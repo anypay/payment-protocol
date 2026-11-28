@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-00AB55?style=for-the-badge&labelColor=161C24" alt="Anypay" /></a>
+  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-0077C0?style=for-the-badge&labelColor=161616" alt="Anypay" /></a>
   <a href="https://www.npmjs.com/package/payment-protocol"><img src="https://img.shields.io/npm/v/payment-protocol?style=for-the-badge" alt="npm version" /></a>
   <a href="https://www.npmjs.com/package/payment-protocol"><img src="https://img.shields.io/npm/dm/payment-protocol?style=for-the-badge" alt="npm downloads" /></a>
-  <a href="https://github.com/anypay/payment-protocol/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-ISC-00AB55?style=for-the-badge&labelColor=161C24" alt="License" /></a>
+  <a href="https://github.com/anypay/payment-protocol/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-ISC-0077C0?style=for-the-badge&labelColor=161616" alt="License" /></a>
 </p>
 
 <p align="center">
@@ -178,6 +178,6 @@ Licensed under the **ISC License**. See [LICENSE](LICENSE) file in the repositor
 ---
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://raw.githubusercontent.com/anypay/anypayx.com/master/public/logo/logo_single.svg" alt="Anypay" width="56" /></a><br/>
+  <a href="https://www.anypayx.com"><img src="docs/assets/logo.svg" alt="Anypay" width="56" /></a><br/>
   <sub>Bitcoin & Stablecoin Payments For Business · <a href="https://www.anypayx.com">anypayx.com</a> · <a href="https://x.com/xanypay">@xanypay</a></sub>
 </p>
